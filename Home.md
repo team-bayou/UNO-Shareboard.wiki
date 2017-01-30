@@ -1,1 +1,1 @@
-Welcome to the UNO-Shareboard wiki!
+[[Step-By-Step Contribution Guide|Step-By-Step-Contribution-Guide]]
