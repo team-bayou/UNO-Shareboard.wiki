@@ -12,7 +12,7 @@ To create a new issue:
 - Give the issue a succinct title.
 - Fill out the description with as much detail as needed to make it clear what the issue is meant to do.
 - Assign to the issue only those who are going to contribute to the issue. If you've touched the branch, you should be assigned.
-- Give the issue a relevant label.
+- Give the issue a relevant label. `enhancement` for a new feature, `bug` for a bug fix.
 - If the issue is part of a GitHub milestone, assign the milestone to the issue.
 
 Each issue should have one specific goal in mind and should not deviate from that goal. If you realize you have to change something that is unrelated to the task at hand, create a new issue for it.
