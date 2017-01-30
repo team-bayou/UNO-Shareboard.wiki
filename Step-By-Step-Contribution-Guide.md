@@ -34,7 +34,10 @@ All work related to the issue should be done on this branch. Keep your commits s
 
 Once you've finished the necessary work and are ready to create a PR from the branch you've created, view your branch on GitHub and click "New pull request." Make sure `dev` is selected as the base branch and your branch is the `compare` branch.
 
-When writing out the description for your PR **before submitting the PR**, you must add `closes #<issue_number>` on its own line, where `<issue_number>` is the number of the issue on Waffle. This will tell Waffle that the PR you are creating is associated with the issue that you were completing on Waffle, and that this PR will close that issue.
+When writing out the description for your PR in the "Leave a comment" box **before submitting the PR**, you must add `closes #<issue_number>` on its own line, where `<issue_number>` is the number of the issue on Waffle. This will tell Waffle that the PR you are creating is associated with the issue that you were completing on Waffle, and that this PR will close that issue.
 
-Once you're done filling out the description, submit your PR. 
+Once you're done filling out the description, submit your PR.  
 Before a PR can be merged into the target branch, another developer must approve of the PR and the PR must pass all build tests.
+
+### Reviewing a PR
+
