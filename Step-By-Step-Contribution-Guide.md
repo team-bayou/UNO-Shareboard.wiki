@@ -39,5 +39,10 @@ When writing out the description for your PR in the "Leave a comment" box **befo
 Once you're done filling out the description, submit your PR.  
 Before a PR can be merged into the target branch, another developer must approve of the PR and the PR must pass all build tests.
 
-### Reviewing a PR
+### Reviewing a PR (WIP, need an example PR to review)
 
+To review a PR, click ??? (TBD)
+
+Once you're done reviewing the PR, click the "Review changes" drop-down and fill out your comment on the review.
+- If the PR is approved, click the "Approved" radio button before submitting.
+- If the PR needs changes before merging, leave the default radio button selected before submitting.
