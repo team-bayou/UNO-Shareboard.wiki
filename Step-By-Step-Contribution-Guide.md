@@ -51,8 +51,8 @@ After the PR has been approved as the build has passed, merge in the PR and dele
 
 ### Checking on the build
 
-TBD
+Once the PR is approved to be merged into dev, a build will be triggered via the Snap CI/CD tool which upon completion will deploy the app to the dev server on Heroku. A pipeline of the deploy process can be viewed at https://app.snap-ci.com/team-bayou/UNO-Shareboard/branch/dev . If every step passes successfully, it will deploy to the dev server on Heroku. 
 
 ### Deploying the app
 
-TBD
+Once the previous step is complete, go to https://dashboard.heroku.com/pipelines/48a703b5-76c3-4975-8dd6-1a991c1586a9 to view if the build has been deployed to the dev server. You should see a message on the dev server box that states it has been deployed within a few minutes of your merge. At this point, test your changes on dev via https://uno-shareboard-dev.herokuapp.com/ . Once all changes have been confirmed to work along with one other team member, click the promote to staging button. After this is done, do not deploy any further. Once a week on Wednesdays we will do our deployment to QA and Production as a team.
