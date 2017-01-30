@@ -4,7 +4,7 @@ The following is a complete step-by-step walkthrough on how to go from creating 
 
 ### Creating the issue/task
 
-We will be using [Waffle](https://waffle.io/team-bayou/UNO-Shareboard) to keep track of the issues that will need to be worked on and are currently being worked on. Issues can also be thought of as tasks.
+We will be using Waffle to keep track of the issues that will need to be worked on and are currently being worked on. Issues can also be thought of as tasks.
 
 To create a new issue:
 - Visit [Waffle](https://waffle.io/team-bayou/UNO-Shareboard).
@@ -20,7 +20,7 @@ Each issue should have one specific goal in mind and should not deviate from tha
 
 ### Doing the code
 
-After creating the issue on [Waffle](https://waffle.io/team-bayou/UNO-Shareboard), you should create a new GitHub branch to use to work on the issue. Each issue should be associated with its own branch.  
+After creating the issue on Waffle, you should create a new GitHub branch to use to work on the issue. Each issue should be associated with its own branch.  
 
 When creating a new branch, use the following naming scheme:  
 ```
@@ -46,3 +46,13 @@ To review a PR, click ??? (TBD)
 Once you're done reviewing the PR, click the "Review changes" drop-down and fill out your comment on the review.
 - If the PR is approved, click the "Approved" radio button before submitting.
 - If the PR needs changes before merging, leave the default radio button selected before submitting.
+
+After the PR has been approved as the build has passed, merge in the PR and delete the branch.
+
+### Checking on the build
+
+TBD
+
+### Deploying the app
+
+TBD
