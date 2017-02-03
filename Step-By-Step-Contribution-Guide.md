@@ -7,7 +7,7 @@ The following is a complete step-by-step walkthrough on how to go from creating 
 We will be using Waffle to keep track of the issues that will need to be worked on and are currently being worked on. Issues can also be thought of as tasks.
 
 To create a new issue:
-- Visit Waffle. Make sure you're on the appropriate board ([Here](https://waffle.io/team-bayou/UNO-Shareboard) for back-end tasks, [here](https://waffle.io/team-bayou/UNO-Shareboard-WebApp) for front-end tasks.)
+- Visit Waffle. Make sure you're on the appropriate board ([here](https://waffle.io/team-bayou/UNO-Shareboard) for back-end tasks, [here](https://waffle.io/team-bayou/UNO-Shareboard-WebApp) for front-end tasks.)
 - Click on "Add Issue" at the top of the page.
 - Give the issue a succinct title.
 - Fill out the description with as much detail as needed to make it clear what the issue is meant to do.
