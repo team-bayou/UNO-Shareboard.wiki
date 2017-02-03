@@ -24,7 +24,7 @@ After creating the issue on Waffle, you should create a new GitHub branch to use
 
 When creating a new branch, use the following naming scheme:  
 ```
-<label>/#<issue_number>/<branch_name>
+<label>/<issue_number>-<branch_name>
 ```
 where `<label>` is the label that the issue has (enhancement/bug), `<issue_number>` is the number of the issue on Waffle, and `<branch_name>` is whatever name you decide to give to the branch.
 
