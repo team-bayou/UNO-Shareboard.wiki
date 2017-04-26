@@ -17,6 +17,7 @@ A *Admin* is a super user who can perform most of the [Registered User](#registe
 - [Use Case: Forgot Password](#use-case-forgot-password)
 - [Use Case: Reset Password](#use-case-reset-password)
 - [Use Case: Register](#use-case-register)
+- [Use Case: Verify Account](#use-case-verify-account)
 - [Use Case: Login](#use-case-login)
 - [Use Case: View User Profile](#use-case-view-user-profile)
 - [Use Case: Edit User Profile](#use-case-edit-user-profile)
@@ -43,13 +44,19 @@ A *Admin* is a super user who can perform most of the [Registered User](#registe
 
 ## Use Case: Forgot Password
 
-The user forgot his password and wants to reset it. He clicks on the *Forgot Password* link on the landing page and gets redirected to the *Forgot Password* page. He enters the e-mail address that he registered with and clicks on *Submit*. After that, the system will send an e-mail with instructions on how to reset the password.
+The user forgot his password and wants to reset it. He clicks on the *Forgot Password* link on the landing page and gets redirected to the *Forgot Password* page. He enters the e-mail address that he registered with and clicks on *Submit*. After that, the system sends an e-mail with instructions on how to reset the password.
 
 ## Use Case: Reset Password
 
-The user clicks on the link in the e-mail he received from [Use Case: Forgot Password](#use-case-forgot-password) and gets redirected to the *Reset Password* page. He enters the verification code sent with the previous e-mail and his new password.
+The user clicks on the link in the e-mail he received from [Use Case: Forgot Password](#use-case-forgot-password) and gets redirected to the *Reset Password* page. He enters the verification code sent with the previous e-mail, his new password and clicks on *Submit*.
 
 ## Use Case: Register
+
+The user wants to sign up for the web application. He switches to the *Register* tab on the landing page. Enters a valid e-mail address and chooses his password. After that, the systems sends an e-mail with instructions on how to verify the new user account.
+
+## Use Case: Verify Account
+
+The user clicks on the link in the e-mail he received from [Use Case: Register](#use-case-register) and gets redirected to the *Verify Account* page. He enters the verification code sent with the previous e-mail and further user information, such as account name, full name, and phone number if wanted and clicks on *Submit*.
 
 ## Use Case: Login
 
