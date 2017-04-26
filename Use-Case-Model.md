@@ -145,7 +145,7 @@ The admin creates a new category by adding a new row to the table of categories 
 
 ## Use Case: Edit Category
 
-The admin clicks in a specific column in the table of categories and on the *Save changes* button to edit the existing category.
+The admin clicks in a specific column in the table of categories, changes information about the specific category, and clicks on the *Save changes* button to edit the existing category.
 
 ## Use Case: Delete Category
 
@@ -157,7 +157,7 @@ The admin enters a user's e-email address, account name, or ID in the search box
 
 ## Use Case: Edit User
 
-The admin clicks in a specific column in the table of a specific user and on the *Save changes* button to edit the existing user.
+The admin clicks in a specific column in the table of a specific user, changes information about the specific user, and clicks on the *Save changes* button to edit the existing user.
 
 ## Use Case: Delete User
 
