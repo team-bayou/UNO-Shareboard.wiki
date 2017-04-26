@@ -85,11 +85,15 @@ The user clicks on a specific listing to get more details about it as well as th
 
 ## Use Case: Create Listing
 
-The user clicks on the *Create Listing* link in the navigation bar to get to the *Create Listing* page. He enters several kinds of information about the new listing such as title, description, price, and trade item, and chooses a category and an specific ad type. He also uploads and adds images to the new listing and clicks *Submit* to actually create it.
+The user clicks on the *Create Listing* link in the navigation bar and gets redirected to the *Create Listing* page. He enters several information about the new listing such as title, description, price, and trade item, and chooses a category and an specific ad type the listing should belong to. He also uploads images to the new listing and clicks *Submit* to actually create it.
 
 ## Use Case: Edit Listing
 
+The user clicks on the *Edit* button on his listing to edit information about it.
+
 ## Use Case: Delete Listing
+
+The user clicks on the *Delete* button on his listing to delete it permanently.
 
 ## Use Case: Search Listings
 
