@@ -1,4 +1,4 @@
-The code development is divided in [Frontend](#frontend) & [Backend](#backend) implemented independently of each other.
+The code development is divided in [Frontend](#frontend) and [Backend](#backend) implemented independently of each other.
 
 # Frontend
 You can find the source code [here](https://github.com/team-bayou/UNO-Shareboard-WebApp).
