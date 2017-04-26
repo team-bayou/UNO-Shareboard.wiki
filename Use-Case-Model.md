@@ -117,7 +117,7 @@ The user clicks on the *Edit* button on his specific, submitted review to edit i
 
 ## Use Case: View Reviews
 
-The user clicks on the *View this user's reviews* button on the profile page of a specific user to view a list of all available reviews the user received from other users.
+The user clicks on the *View this user's reviews* button on the profile page of a specific user to view a list of all available reviews this specific user received from other users.
 
 ## Use Case: View submitted Reviews
 
@@ -129,15 +129,27 @@ The user clicks on the *My received reviews* link in the navigation bar to view 
 
 ## Use Case: Report Problem
 
+The user clicks on the *Report a problem* link in the footer to send a detailed problem report to the application's developers.
+
 ## Use Case: Report Listing
+
+The user clicks on the *Report this listing* link on the details page of a specific listing to send a detailed problem report about the listing to the application's developers.
 
 ## Use Case: Report User
 
+The user clicks on the *Report this user* button on the profile page of a specific user to send a detailed problem report about this specific user to the application's developers.
+
 ## Use Case: Create Category
+
+The admin creates a new category by adding a new row to the table of categories and providing a category title and description.
 
 ## Use Case: Edit Category
 
+The admin clicks in a specific column in the table of categories and on the *Save changes* button to edit the existing category.
+
 ## Use Case: Delete Category
+
+The admin clicks on the *Delete* button in a specific row in the table of categories to delete the existing category.
 
 ## Use Case: Search User
 
