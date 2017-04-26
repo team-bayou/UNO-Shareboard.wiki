@@ -16,7 +16,11 @@ A *Admin* is a super user who can perform most of the [Registered User](#registe
 
 ## Use Case: Reset Password
 
+The user 
+
 ## Use Case: Forgot Password
+
+The user forgot his password and wants to reset it. He clicks on the *Forgot Password* link on the landing page and gets redirected to the *Forgot Password* page. He enters the e-mail address that he registered with and clicks on *Submit*. The system will send an e-mail with instructions on how to reset the password.
 
 ## Use Case: Login
 
