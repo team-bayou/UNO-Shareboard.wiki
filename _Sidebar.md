@@ -1,14 +1,15 @@
 - [[Home|Home]]
 - [[Implementation|Implementation]]
 - [[Use Case Model|Use-Case-Model]]
-  - [Use Cases](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#Use-Cases)
-  - [Use Case Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#Use-Case-Diagram)
+  - [Actors](https://github.com/team-bayou/UNO-Shareboard/wiki/Actors#actors)
+  - [Use Cases](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#use-cases)
+  - [Use Case Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#use-case-diagram)
 - [[Domain Model|Domain-Model]]
-  - [Conceptual Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#Conceptual-Class-Diagram)
-  - [Interaction Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#Interaction-Diagram)
+  - [Conceptual Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#conceptual-class-diagram)
+  - [Interaction Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#interaction-diagram)
 - [[Design Model|Design-Model]]
-  - [Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#Class-Diagram)
-  - [ER Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#ER-Diagram)
+  - [Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#class-diagram)
+  - [ER Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#er-diagram)
 - [[User Manual|User-Manual]]
 - [[Used Technologies|Technologies]]
 - [[Contribution Guide|Contribution-Guide]]
