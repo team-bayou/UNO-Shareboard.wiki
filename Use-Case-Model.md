@@ -58,7 +58,7 @@ The user clicks on the link in the e-mail he received from [Use Case: Forgot Pas
 
 ## Use Case: Verify Account
 
-**Main Success Scenario:** The user clicks on the link in the e-mail he received from [Use Case: Register](#use-case-register) and gets redirected to the *Verify Account* page. He enters the verification code sent with the previous e-mail and further user information, such as account name, full name, and phone number if wanted and clicks on *Submit*.
+**Main Success Scenario:** The user clicks on the link in the e-mail he received from [Use Case: Register](#use-case-register) and gets redirected to the *Verify Account* page. He enters the verification code sent with the previous e-mail and further contact information, such as account name, full name, and phone number if wanted and clicks on *Submit*.
 
 **Alternative Scenario:** If the user enters an account name that already exists, show an error message and request the user to enter another account name.
 
@@ -73,9 +73,17 @@ The user clicks on the link in the e-mail he received from [Use Case: Forgot Pas
 
 ## Use Case: View User Profile
 
+The user clicks on the *Profile* link in the navigation bar to get to his profile which shows the profile picture and contact information.
+
 ## Use Case: Edit User Profile
 
+**Main Success Scenario:** The user clicks on the *Edit Profile* link in the navigation bar to edit his user information as well as his password and the profile picture.
+
+**Alternative Scenario:** The user clicks on the *Edit Profile* link on the *Profile* page to edit his user information as well as his password and the profile picture.
+
 ## Use Case: View Listing Details
+
+
 
 ## Use Case: Create Listing
 
