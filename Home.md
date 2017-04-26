@@ -16,5 +16,3 @@ University of New Orleans
 
 ## Date
 May 03, 2017
-
-[[Step-By-Step Contribution Guide|Step-By-Step-Contribution-Guide]]
