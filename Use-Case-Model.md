@@ -52,13 +52,24 @@ The user clicks on the link in the e-mail he received from [Use Case: Forgot Pas
 
 ## Use Case: Register
 
-The user wants to sign up for the web application. He switches to the *Register* tab on the landing page. He enters a valid e-mail address and chooses a password. After that, the systems sends an e-mail with instructions on how to verify his account.
+**Main Success Scenario:** The user wants to sign up for the web application. He switches to the *Register* tab on the landing page. He enters a valid e-mail address and chooses a password. After that, the systems sends an e-mail with instructions on how to verify his account.
+
+**Alternative Scenario:** If the user enters a e-mail address that already exists, show an error message and request the user to enter another e-mail address.
 
 ## Use Case: Verify Account
 
-The user clicks on the link in the e-mail he received from [Use Case: Register](#use-case-register) and gets redirected to the *Verify Account* page. He enters the verification code sent with the previous e-mail and further user information, such as account name, full name, and phone number if wanted and clicks on *Submit*.
+**Main Success Scenario:** The user clicks on the link in the e-mail he received from [Use Case: Register](#use-case-register) and gets redirected to the *Verify Account* page. He enters the verification code sent with the previous e-mail and further user information, such as account name, full name, and phone number if wanted and clicks on *Submit*.
+
+**Alternative Scenario:** If the user enters an account name that already exists, show an error message and request the user to enter another account name.
 
 ## Use Case: Login
+
+**Main Success Scenario:** The user wants to sign in and use the web application. He switches to the *Login* tab on the landing page. He enters the e-mail address and password that he registered with. He gets redirected to the *Home* page.
+
+**Alternative Scenarios:**
+
+- The user enters his account name and password that he registered with to sign in for the web application.
+- If one of the user's e-mail address/account name or password is wrong, show an error message and request the user to enter his credentials again.
 
 ## Use Case: View User Profile
 
