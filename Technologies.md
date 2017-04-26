@@ -1,0 +1,5 @@
+- [Waffle](https://waffle.io/team-bayou/UNO-Shareboard)
+- [Snap CI](https://snap-ci.com/) (_shutting down by August 01, 2017_)
+- [Heroku](https://www.heroku.com/home)
+- [ReactJS](https://reactjs.net/)
+- [UIkit](https://getuikit.com/)
