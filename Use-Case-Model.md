@@ -10,7 +10,7 @@ A *Registered User* extends the functions of a [Guest](#guest) and can perform e
 
 ## Admin
 
-A *Admin* is a super user who can perform most of the [Registered User's](#registered-user) actions (with some exceptions) and further administrative actions, such as [Edit User](#use-case-edit-user), [Delete User](#use-case-delete-user), [Edit Category](#use-case-edit-category), and [Delete Category](#use-case-delete-category).
+A *Admin* is a super user who can perform most of the [Registered User](#registered-user)'s actions (with some exceptions) and further administrative actions, such as [Edit User](#use-case-edit-user), [Delete User](#use-case-delete-user), [Edit Category](#use-case-edit-category), and [Delete Category](#use-case-delete-category).
 
 # Use Cases
 
@@ -21,6 +21,50 @@ A *Admin* is a super user who can perform most of the [Registered User's](#regis
 ## Use Case: Login
 
 ## Use Case: Register
+
+## Use Case: View User Profile
+
+## Use Case: Edit User Profile
+
+## Use Case: View Listing Details
+
+## Use Case: Create Listing
+
+## Use Case: Edit Listing
+
+## Use Case: Delete Listing
+
+## Use Case: Search Listings
+
+## Use Case: View Listings
+
+## Use Case: Give Review
+
+## Use Case: Edit Review
+
+## Use Case: View Reviews
+
+## Use Case: View submitted Reviews
+
+## Use Case: View received Reviews
+
+## Use Case: Report Problem
+
+## Use Case: Report Listing
+
+## Use Case: Report User
+
+## Use Case: Create Category
+
+## Use Case: Edit Category
+
+## Use Case: Delete Category
+
+## Use Case: Search User
+
+## Use Case: Edit User
+
+## Use Case: Delete User
 
 # Use Case Diagram
 
