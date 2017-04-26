@@ -52,7 +52,7 @@ The user clicks on the link in the e-mail he received from [Use Case: Forgot Pas
 
 ## Use Case: Register
 
-The user wants to sign up for the web application. He switches to the *Register* tab on the landing page. Enters a valid e-mail address and chooses his password. After that, the systems sends an e-mail with instructions on how to verify the new user account.
+The user wants to sign up for the web application. He switches to the *Register* tab on the landing page. He enters a valid e-mail address and chooses a password. After that, the systems sends an e-mail with instructions on how to verify his account.
 
 ## Use Case: Verify Account
 
