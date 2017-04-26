@@ -85,29 +85,47 @@ The user clicks on a specific listing to get more details about it as well as th
 
 ## Use Case: Create Listing
 
-The user clicks on the *Create Listing* link in the navigation bar and gets redirected to the *Create Listing* page. He enters several information about the new listing such as title, description, price, and trade item, and chooses a category and an specific ad type the listing should belong to. He also uploads images to the new listing and clicks *Submit* to actually create it.
+The user clicks on the *Create Listing* link in the navigation bar and gets redirected to the *Create Listing* page. He enters several information about the new listing such as title, description, price, and trade item, and chooses a category and a specific ad type the listing should belong to. He also uploads images to the new listing and clicks *Submit* to create it.
 
 ## Use Case: Edit Listing
 
-The user clicks on the *Edit* button on his listing to edit information about it.
+The user clicks on the *Edit* button on his specific listing to edit information about it.
 
 ## Use Case: Delete Listing
 
-The user clicks on the *Delete* button on his listing to delete it permanently.
+The user clicks on the *Delete* button on his specific listing to delete it permanently.
 
 ## Use Case: Search Listings
 
+**Main Success Scenario:** The user enters information about listings he wants to search for in the search box above the listing list and clicks *Search* to view a list of all available listings which matches the given search criteria.
+
+**Alternative Scenario:** If no listing matches the given search criteria, show "You search returned no listings".
+
 ## Use Case: View Listings
+
+**Main Success Scenario:** The user clicks on the *Buy/Seek* link in the navigation bar to view a list of all available listings of type *seek*.
+
+**Alternative Scenario:** The user clicks on the *Sell/Offer* link in the navigation bar to view a list of all available listings of type *offer*.
 
 ## Use Case: Give Review
 
+The user clicks on the *Review this user* button on the profile page of a specific user to submit a review which contains a 5-star rating and textual comments.
+
 ## Use Case: Edit Review
+
+The user clicks on the *Edit* button on his specific, submitted review to edit it.
 
 ## Use Case: View Reviews
 
+The user clicks on the *View this user's reviews* button on the profile page of a specific user to view a list of all available reviews the user received from other users.
+
 ## Use Case: View submitted Reviews
 
+The user clicks on the *My submitted reviews* link in the navigation bar to view a list of all available reviews he submitted to other users.
+
 ## Use Case: View received Reviews
+
+The user clicks on the *My received reviews* link in the navigation bar to view a list of all available reviews he received from other users.
 
 ## Use Case: Report Problem
 
