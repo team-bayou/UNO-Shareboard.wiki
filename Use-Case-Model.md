@@ -149,13 +149,19 @@ The admin clicks in a specific column in the table of categories and on the *Sav
 
 ## Use Case: Delete Category
 
-The admin clicks on the *Delete* button in a specific row in the table of categories to delete the existing category.
+The admin clicks on the *Delete* button in a specific row in the table of categories to delete the category permanently.
 
 ## Use Case: Search User
 
+The admin enters a user's e-email address, account name, or ID in the search box on the *Admin* page and clicks *Find* to view a table with information about the user who matches the given search criteria.
+
 ## Use Case: Edit User
 
+The admin clicks in a specific column in the table of a specific user and on the *Save changes* button to edit the existing user.
+
 ## Use Case: Delete User
+
+The admin clicks on the *Delete* button in the table of a specific user to delete the user permanently.
 
 # Use Case Diagram
 
