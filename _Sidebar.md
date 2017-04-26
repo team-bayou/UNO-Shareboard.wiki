@@ -1,7 +1,7 @@
 - [[Home|Home]]
 - [[Implementation|Implementation]]
 - [[Use Case Model|Use-Case-Model]]
-  - [Actors](https://github.com/team-bayou/UNO-Shareboard/wiki/Actors#actors)
+  - [Actors](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#actors)
   - [Use Cases](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#use-cases)
   - [Use Case Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#use-case-diagram)
 - [[Domain Model|Domain-Model]]
