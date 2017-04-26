@@ -8,11 +8,9 @@ A web application created by Team Bayou in UNO's Spring 2017 in partial fulfillm
 Joshua Eaton, Rachel Guillory, Stefan Haselwanter, Parker Sprouse, David Stroud
 
 ## Supervisor
-Minhaz F. Zibran, PhD
+Minhaz F. Zibran, PhD  
+Department of Computer Science  
+University of New Orleans, LA, USA
 
-Department of Computer Science
-
-University of New Orleans
-
-## Date
+## Submission Date
 May 03, 2017
