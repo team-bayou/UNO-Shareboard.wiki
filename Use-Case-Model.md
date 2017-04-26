@@ -77,15 +77,15 @@ The user clicks on the *Profile* link in the navigation bar to get to his profil
 
 ## Use Case: Edit User Profile
 
-**Main Success Scenario:** The user clicks on the *Edit Profile* link in the navigation bar to edit his user information as well as his password and the profile picture.
-
-**Alternative Scenario:** The user clicks on the *Edit Profile* link on the *Profile* page to edit his user information as well as his password and the profile picture.
+The user clicks on the *Edit Profile* link in the navigation bar to edit his user information as well as his password and the profile picture.
 
 ## Use Case: View Listing Details
 
-
+The user clicks on a specific listing to get more details about it as well as the owner of that listing.
 
 ## Use Case: Create Listing
+
+The user clicks on the *Create Listing* link in the navigation bar to get to the *Create Listing* page. He enters several kinds of information about the new listing such as title, description, price, and trade item, and chooses a category and an specific ad type. He also uploads and adds images to the new listing and clicks *Submit* to actually create it.
 
 ## Use Case: Edit Listing
 
