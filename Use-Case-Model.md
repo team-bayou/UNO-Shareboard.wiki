@@ -2,7 +2,7 @@
 
 ## Guest
 
-A *Guest* is a user who is not registered yet and can perform one of the following basic actions: [Login](#use-case-login), [Register](#use-case-register), [Forgot Password](#use-case-forgot-password), [Reset Password](#use-case-reset-password).
+A *Guest* is a user who is not registered yet and can perform one of the following basic actions: [Register](#use-case-register), [Login](#use-case-login), [Forgot Password](#use-case-forgot-password), [Reset Password](#use-case-reset-password).
 
 ## Registered User
 
@@ -16,6 +16,7 @@ A *Admin* is a super user who can perform most of the [Registered User](#registe
 
 - [Use Case: Forgot Password](#use-case-forgot-password)
 - [Use Case: Reset Password](#use-case-reset-password)
+- [Use Case: Register](#use-case-register)
 - [Use Case: Login](#use-case-login)
 - [Use Case: View User Profile](#use-case-view-user-profile)
 - [Use Case: Edit User Profile](#use-case-edit-user-profile)
@@ -48,9 +49,9 @@ The user forgot his password and wants to reset it. He clicks on the *Forgot Pas
 
 The user clicks on the link in the e-mail he received from [Use Case: Forgot Password](#use-case-forgot-password) and gets redirected to the *Reset Password* page. He enters the verification code sent with the previous e-mail and his new password.
 
-## Use Case: Login
-
 ## Use Case: Register
+
+## Use Case: Login
 
 ## Use Case: View User Profile
 
