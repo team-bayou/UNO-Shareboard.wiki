@@ -11,4 +11,4 @@
   - [ER Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#ER-Diagram)
 - [[User Manual|User-Manual]]
 - [[Used Technologies|Technologies]]
-- [[Step-By-Step Contribution Guide|Contribution-Guide]]
+- [[Contribution Guide|Contribution-Guide]]
