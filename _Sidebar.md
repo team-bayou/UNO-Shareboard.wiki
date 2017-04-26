@@ -1,4 +1,4 @@
-- [[Home|UNO-Shareboard]]
+- [[Home|Home]]
 - [[Implementation|Implementation]]
 - [[Use Case Model|Use-Case-Model]]
   - [Use Cases](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#Use-Cases)
