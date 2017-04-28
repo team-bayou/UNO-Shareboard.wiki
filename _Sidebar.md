@@ -1,4 +1,5 @@
 - [[Home|Home]]
+- [[Introduction|Introduction]]
 - [[Implementation|Implementation]]
 - [[Use Case Model|Use-Case-Model]]
   - [Actors](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#actors)
