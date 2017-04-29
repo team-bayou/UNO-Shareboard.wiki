@@ -1,5 +1,7 @@
 # Class Diagrams
 
+Due to the large number of Java packages and classes, we decided to split the class diagram into smaller parts to reduce its size and to make it more readable.
+
 ## Class Diagram: Packages
 
 ![Class Diagram Packages](https://github.com/team-bayou/UNO-Shareboard/tree/dev/src/main/resources/uml/class-diagram-packages.png)
