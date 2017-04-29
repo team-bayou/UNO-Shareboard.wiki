@@ -1,5 +1,16 @@
-- [Waffle](https://waffle.io/team-bayou/UNO-Shareboard)
-- [Snap CI](https://snap-ci.com/) (_shutting down by August 01, 2017_)
-- [Heroku](https://www.heroku.com/home)
-- [ReactJS](https://reactjs.net/)
-- [UIkit](https://getuikit.com/)
+# Development
+- [GitHub](https://github.com/) as Version Control System (VCS)
+- [Heroku](https://www.heroku.com/home) as Web Hosting Service
+- [ReactJS](https://reactjs.net/) and [UIkit](https://getuikit.com/) for Frontend Development
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/) as Integrated Development Environment (IDE)
+- [Maven](https://maven.apache.org/) as Build Automation Tool 
+- [JUnit](http://junit.org/) as Unit Testing Framework
+
+# Database
+- [Flyway](https://flywaydb.org/) as Migration Tool
+- [PostgreSQL](https://www.postgresql.org/) as Database Management System (DBMS)
+
+# Project Management
+- [Slack](https://slack.com/) for Team Communication
+- [Waffle](https://waffle.io/team-bayou/UNO-Shareboard) as Project Management Tool (Issue Tracker)
+- [Snap CI](https://snap-ci.com/) for Continuous Integration (CI)
