@@ -9,7 +9,7 @@
   - [Conceptual Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#conceptual-class-diagram)
   - [Interaction Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#interaction-diagram)
 - [[Design Model|Design-Model]]
-  - [Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#class-diagram)
+  - [Class Diagrams](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#class-diagrams)
   - [ER Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#er-diagram)
 - [[User Manual|User-Manual]]
 - [[Used Technologies|Technologies]]
