@@ -12,5 +12,5 @@
   - [Class Diagrams](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#class-diagrams)
   - [ER Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#er-diagram)
 - [[User Manual|User-Manual]]
-- [[Used Technologies|Technologies]]
+- [[Technologies|Technologies]]
 - [[Contribution Guide|Contribution-Guide]]
