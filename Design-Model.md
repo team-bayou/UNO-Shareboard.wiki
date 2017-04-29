@@ -36,7 +36,7 @@ This class diagram consists of the two types of classes *ResourceAccessor* and *
 
 ## Class Diagram: Utilities
 
-This class diagram consists of further helper and utility classes such as *Validator*, *Exception* and user-defined *Enum*s.
+This class diagram consists of one configuration class *Security*, further helper and utility classes such as *Validator*, *Exception* and user-defined *Enum*s.
 
 ![Class Diagram Utils](https://github.com/team-bayou/UNO-Shareboard/tree/dev/src/main/resources/uml/class-diagram-utils.png)
 
