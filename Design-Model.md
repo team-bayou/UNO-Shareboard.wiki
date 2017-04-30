@@ -20,7 +20,7 @@ This class diagram represents an overall view of the application and shows the d
 
 ## Class Diagram: Domains
 
-![Class Diagram Domains](https://github.com/team-bayou/UNO-Shareboard/tree/dev/src/main/resources/uml/class-diagram-domains.png)
+![Class Diagram Domains](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagram-domains.png)
 
 ## Class Diagram: Logic
 
