@@ -13,8 +13,8 @@
 1. Begin by click register in the top right hand corner of the login screen.  
 2. Next, fill the out the required forms and click the black button labeled "REGISTER."   
 3. An e-mail should arrive within 5-10 minutes containing your verification code and a link.   
-4. Click the link and enter the registration code and fill out the username, first name, last name, and phone number. Next, click the black button labeled "Complete Registration."  
-5. You should now be prompted with a "Verification Complete" screen. Click the blue link labeled "here."  
+4. Click the link, enter the registration code and fill out the username, first name, last name, and phone number boxes. After, click the black button labeled "Complete Registration."  
+5. You should now be prompted with a "Verification Complete" window. Click the blue link labeled "here."  
 6. You should now be back at the login screen. Enter your username/e-mail address with your password and click the black button labeled "Login."  
 
 ### How to create a listing
@@ -30,4 +30,5 @@
 
 1. The bottom right hand corner, of each ad, contains the user's icon that posted this advertisement. Click this icon.
 2. Next, navigate to the right side of the screen and click the green button labeled "REVIEW THIS USER."
-3. Give the user up to five, with five being the very best experience and one being the very worst. Optionally, you can leave a comment to the user. Click the green button labeled "SUBMIT" when your finished.
+3. Give the user up to five stars, with five stars being the very best experience and one star being the very worst. Optionally, you can leave a comment to the user. Click the green button labeled "SUBMIT" when your finished.
+4. Your user reviews and your received reviews can be viewed by locating the "REVIEWS" drop down menu button on the navigation bar and clicking either "My Submitted Reviews" or "My Received Reviews." 
