@@ -28,7 +28,7 @@
 
 ### How to Review a User
 
-1. The bottom right hand corner, of each ad, contains the user's icon that posted this advertisement. Click this icon.
+1. In the bottom right hand corner, of each ad, contains the user's icon that posted the advertisement. Click this icon.
 2. Next, navigate to the right side of the screen and click the green button labeled "REVIEW THIS USER."
 3. Give the user up to five stars, with five stars being the very best experience and one star being the very worst. Optionally, you can leave a comment to the user. Click the green button labeled "SUBMIT" when your finished.
 4. Your user reviews and your received reviews can be viewed by locating the "REVIEWS" drop down menu button on the navigation bar and clicking either "My Submitted Reviews" or "My Received Reviews." 
