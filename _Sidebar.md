@@ -6,7 +6,7 @@
   - [Use Cases](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#use-cases)
   - [Use Case Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Use-Case-Model#use-case-diagram)
 - [[Domain Model|Domain-Model]]
-  - [Conceptual Class Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#conceptual-class-diagram)
+  - [Conceptual Class Diagrams](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#conceptual-class-diagrams)
   - [Interaction Diagram](https://github.com/team-bayou/UNO-Shareboard/wiki/Domain-Model#interaction-diagram)
 - [[Design Model|Design-Model]]
   - [Class Diagrams](https://github.com/team-bayou/UNO-Shareboard/wiki/Design-Model#class-diagrams)
