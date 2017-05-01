@@ -2,11 +2,11 @@
 
 ## Tutorials:
 
-- [How to Create a Account:](#how-to-create-a-account)
+- [How to Create an Account:](#how-to-create-an-account)
 - [How to Create a Listing:](#how-to-create-a-listing)
 - [How to Review a User:](#how-to-review-a-user)
 
-### How to Create a Account:
+### How to Create an Account:
 
 **IMPORTANT**: To register an account, you must have a UNO e-mail address.   
       
