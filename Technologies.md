@@ -6,7 +6,6 @@
 - [Maven](https://maven.apache.org/) as Build Automation Tool 
 - [Snap CI](https://snap-ci.com/) for Continuous Integration (CI)
 - [JUnit](http://junit.org/) as Unit Testing Framework
-- [IntelliJ IDEA](https://www.jetbrains.com/idea/) as Integrated Development Environment (IDE)
 
 # Database
 - [Flyway](https://flywaydb.org/) as Migration Tool
