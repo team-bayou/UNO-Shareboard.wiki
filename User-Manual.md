@@ -1,5 +1,7 @@
-# User Manuel
+# User Manual
 
 ## Tutorials:
 
-- [Create Listing]()
+- [How to create a listing:](#How-to-create-a-listing)
+
+### How to create a listing:
