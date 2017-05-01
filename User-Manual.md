@@ -2,9 +2,9 @@
 
 ## Tutorials:
 
-- [How to Create a Account:](#How-to-Create-a-Account)
-- [How to Create a Listing:](#How-to-Create-a-Listing)
-- [How to Give a User Review:](#How-to-Give-a-User-Review)
+- [How to Create a Account:](#how-to-create-a-account)
+- [How to Create a Listing:](#how-to-create-a-listing)
+- [How to Give a User Review:](#how-to-give-a-user-review)
 
 ### How to Create a Account:
 
@@ -27,3 +27,5 @@
 6. Once you have filled in the required fields, click the green button labeled "SUBMIT."
 
 ### How to Give a User Review
+
+1. 
