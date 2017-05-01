@@ -2,9 +2,9 @@
 
 ## Tutorials:
 
-- [How to Create an Account:](#how-to-create-an-account)
-- [How to Create a Listing:](#how-to-create-a-listing)
-- [How to Review a User:](#how-to-review-a-user)
+- [How to Create an Account](#how-to-create-an-account)
+- [How to Create a Listing](#how-to-create-a-listing)
+- [How to Review a User](#how-to-review-a-user)
 
 ### How to Create an Account:
 
