@@ -5,6 +5,7 @@
 - [Spring Framework](http://spring.io/) for Backend Development
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) as Integrated Development Environment (IDE)
 - [Maven](https://maven.apache.org/) as Build Automation Tool 
+- [Snap CI](https://snap-ci.com/) for Continuous Integration (CI)
 - [JUnit](http://junit.org/) as Unit Testing Framework
 
 # Database
@@ -14,4 +15,3 @@
 # Project Management
 - [Slack](https://slack.com/) for Team Communication
 - [Waffle](https://waffle.io/team-bayou/UNO-Shareboard) as Project Management Tool (Issue Tracker)
-- [Snap CI](https://snap-ci.com/) for Continuous Integration (CI)
