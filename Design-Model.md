@@ -7,6 +7,7 @@ Due to the large number of Java packages and classes, we decided to split the cl
 - [Class Diagram: Domains](#class-diagram-domains)
 - [Class Diagram: Logic](#class-diagram-logic)
 - [Class Diagram: Persistence](#class-diagram-persistence)
+- [Class Diagram: Utilities](#class-diagram-utilities)
 
 ## Class Diagram: Packages
 
