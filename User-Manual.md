@@ -4,7 +4,7 @@
 
 - [How to Create a Account:](#How-to-Create-a-Account)
 - [How to Create a Listing:](#How-to-Create-a-Listing)
-- [How to Create a User Review:](#How-to-Create-a-User-Review)
+- [How to Give a User Review:](#How-to-Give-a-User-Review)
 
 ### How to Create a Account:
 
@@ -26,4 +26,4 @@
 5. Fill out the "Price" or the "Trade Item" box depending on if your looking to buy/sell an item for currency or trade the item for another item.
 6. Once you have filled in the required fields, click the green button labeled "SUBMIT."
 
-### How to Create a User Review
+### How to Give a User Review
