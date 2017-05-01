@@ -4,7 +4,7 @@
 
 - [How to Create a Account:](#how-to-create-a-account)
 - [How to Create a Listing:](#how-to-create-a-listing)
-- [How to Give a User Review:](#how-to-give-a-user-review)
+- [How to Review a User:](#how-to-review-a-user)
 
 ### How to Create a Account:
 
@@ -26,6 +26,8 @@
 5. Fill out the "Price" or the "Trade Item" box depending on if your looking to buy/sell an item for currency or trade the item for another item.
 6. Once you have filled in the required fields, click the green button labeled "SUBMIT."
 
-### How to Give a User Review
+### How to Review a User
 
-1. 
+1. The bottom right hand corner, of each ad, contains the user's icon that posted this advertisement. Click this icon.
+2. Next, navigate to the right side of the screen and click the green button labeled "REVIEW THIS USER."
+3. Give the user up to five, with five being the very best experience and one being the very worst. Optionally, you can leave a comment to the user. Click the green button labeled "SUBMIT" when your finished.
