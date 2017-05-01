@@ -26,4 +26,4 @@ Step 4: Fill out the "Title", "Description", and select the type of category it 
 Step 5: Fill out the "Price" or the "Trade Item" box depending on if your looking to buy/sell an item for currency or trade the item for another item.
 Step 6: Once you have filled in the required fields, click the green button labeled "SUBMIT."
 
-### How to Review a User
+### How to Create a User Review
