@@ -2,7 +2,7 @@
 
 ## Tutorials:
 
-- [How to Create a Account:](#How-to-Create-a-Account:)
+- [How to Create a Account:](#How-to-Create-a-Account)
 - [How to Create a Listing:](#How-to-Create-a-Listing)
 - [How to Create a User Review:](#How-to-Create-a-User-Review)
 
