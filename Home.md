@@ -5,7 +5,11 @@ A web application created by Team Bayou in UNO's Spring 2017 in partial fulfillm
 ---
 
 ## Contributors
-Joshua Eaton, Rachel Guillory, Stefan Haselwanter, Parker Sprouse, David Stroud
+Joshua Eaton  
+Rachel Guillory  
+Stefan Haselwanter  
+Parker Sprouse  
+David Stroud
 
 ## Supervisor
 Minhaz F. Zibran, PhD  
