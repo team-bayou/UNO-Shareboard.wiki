@@ -20,13 +20,13 @@ This class diagram represents an overall view of the application and shows the d
 
 ![Class Diagram Views](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagrams/views.png)
 
-## Class Diagram: Controllers
-
-![Class Diagram Views](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagrams/controllers.png)
-
 ## Class Diagram: Domains
 
 ![Class Diagram Domains](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagrams/domains.png)
+
+## Class Diagram: Controllers
+
+![Class Diagram Controllers](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagrams/controllers.png)
 
 ## Class Diagram: Logic
 
