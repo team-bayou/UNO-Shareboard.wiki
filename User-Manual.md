@@ -6,7 +6,7 @@
 - [How to Create a Listing](#how-to-create-a-listing)
 - [How to Review a User](#how-to-review-a-user)
 
-### How to Create an Account:
+## How to Create an Account:
 
 **IMPORTANT**: To register an account, you must have a UNO e-mail address.   
       
@@ -27,7 +27,7 @@
 
 6. You should now be back at the login screen. Enter your username/e-mail address with your password and click the black button labeled "Login."
 
-### How to Create a listing
+## How to Create a listing
 
 1. Begin by locating the Navigation bar at the top of the screen and click the drop down menu labeled "Listings." 
 ![How to Create a listing](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/createListing/step1_clickListing.png)  
@@ -46,7 +46,7 @@
 
 6. Once you have filled in the required fields, click the green button labeled "SUBMIT."  
 
-### How to Review a User
+## How to Review a User
 
 1. In the bottom right hand corner, of each ad, contains the user's icon that posted the advertisement. Click this icon.  
 ![How to Review a User](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/giveUserReview/step1_clickUserIcon.png)  
