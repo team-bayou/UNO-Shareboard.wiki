@@ -35,7 +35,7 @@
 2. Navigate down to the end of the list and click "Create New Listings."  
 ![How to Create a listing](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/createListing/step2_clickCreateNewListing.png)  
 
-3. Click inside of the box labeled "Listing Images," to upload an image of your advertisement.
+3. Click inside of the box labeled "Listing Images," to upload an image of your advertisement.  
 ![How to Create a listing](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/createListing/step3_uploadImage.png)    
 
 4. Fill out the "Title", "Description", and select the type of category it falls under.  
