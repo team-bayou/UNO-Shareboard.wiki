@@ -5,6 +5,7 @@ Due to the large number of Java packages and classes, we decided to split the cl
 - [Class Diagram: Packages](#class-diagram-packages)
 - [Class Diagram: Views](#class-diagram-views)
 - [Class Diagram: Domains](#class-diagram-domains)
+- [Class Diagram: Controllers](#class-diagram-controllers)
 - [Class Diagram: Logic](#class-diagram-logic)
 - [Class Diagram: Persistence](#class-diagram-persistence)
 - [Class Diagram: Utilities](#class-diagram-utilities)
@@ -18,6 +19,10 @@ This class diagram represents an overall view of the application and shows the d
 ## Class Diagram: Views
 
 ![Class Diagram Views](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagrams/views.png)
+
+## Class Diagram: Controllers
+
+![Class Diagram Views](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/class-diagrams/controllers.png)
 
 ## Class Diagram: Domains
 
