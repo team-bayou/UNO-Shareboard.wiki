@@ -4,6 +4,7 @@ Due to the large number of Java packages and classes, we decided to split the co
 
 - [Conceptual Class Diagram: Views](#conceptual-class-diagram-views)
 - [Conceptual Class Diagram: Domains](#conceptual-class-diagram-domains)
+- [Conceptual Class Diagram: Controllers](#conceptual-class-diagram-controllers)
 - [Conceptual Class Diagram: Logic](#conceptual-class-diagram-logic)
 - [Conceptual Class Diagram: Persistence](#conceptual-class-diagram-persistence)
 - [Conceptual Class Diagram: Utilities](#conceptual-class-diagram-utilities)
@@ -11,6 +12,10 @@ Due to the large number of Java packages and classes, we decided to split the co
 ## Conceptual Class Diagram: Views
 
 ![Conceptual Class Diagram Views](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/domain-models/views.png)
+
+## Conceptual Class Diagram: Controllers
+
+![Conceptual Class Diagram Controllers](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/domain-models/controllers.png)
 
 ## Conceptual Class Diagram: Domains
 
