@@ -8,7 +8,7 @@
 
 ## How to Create an Account:
 
-**IMPORTANT**: To register an account, you must have a UNO e-mail address.   
+**IMPORTANT**: To register an account, you must have a UNO email address.   
       
 1. Begin by click register in the top right hand corner of the login screen.  
 ![How to Create an Account](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/accountCreation/step1_clickRegister.png)  
@@ -16,7 +16,7 @@
 2. Next, fill the out the required forms and click the black button labeled "REGISTER."  
 ![How to Create an Account](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/accountCreation/step2_fillForm.png)  
   
-3. An e-mail should arrive within 5-10 minutes containing your verification code and a link.   
+3. An email should arrive within 5-10 minutes containing your verification code and a link.   
 ![How to Create an Account](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/accountCreation/step4_checkEmail.png)   
  
 4. Click the link, enter the registration code and fill out the username, first name, last name, and phone number boxes. After, click the black button labeled "Complete Registration."  
@@ -25,7 +25,7 @@
 5. You should now be prompted with a "Verification Complete" window. Click the blue link labeled "here."  
 ![How to Create an Account](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/accountCreation/step6_verComplete.png)  
 
-6. You should now be back at the login screen. Enter your username/e-mail address with your password and click the black button labeled "Login."
+6. You should now be back at the login screen. Enter your username/email address with your password and click the black button labeled "Login."
 
 ## How to Create a listing
 
