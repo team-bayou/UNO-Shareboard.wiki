@@ -48,14 +48,14 @@
 
 ### How to Review a User
 
-1. In the bottom right hand corner, of each ad, contains the user's icon that posted the advertisement. Click this icon.
+1. In the bottom right hand corner, of each ad, contains the user's icon that posted the advertisement. Click this icon.  
 ![How to Review a User](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/giveUserReview/step1_clickUserIcon.png)  
  
-2. Next, navigate to the right side of the screen and click the green button labeled "REVIEW THIS USER."
+2. Next, navigate to the right side of the screen and click the green button labeled "REVIEW THIS USER."  
 ![How to Review a User](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/giveUserReview/step2_clickReviewUser.png)  
 
-3. Give the user up to five stars, with five stars being the very best experience and one star being the very worst. Optionally, you can leave a comment to the user. Click the green button labeled "SUBMIT" when your finished.
+3. Give the user up to five stars, with five stars being the very best experience and one star being the very worst. Optionally, you can leave a comment to the user. Click the green button labeled "SUBMIT" when your finished.  
 ![How to Review a User](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/giveUserReview/step3_submitUserRating.png)  
  
-4. Your user reviews and your received reviews can be viewed by locating the "REVIEWS" drop down menu button on the navigation bar and clicking either "My Submitted Reviews" or "My Received Reviews." 
+4. Your user reviews and your received reviews can be viewed by locating the "REVIEWS" drop down menu button on the navigation bar and clicking either "My Submitted Reviews" or "My Received Reviews."  
 ![How to Review a User](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/user_manual_pics/giveUserReview/step4_viewMyReviews.png)  
