@@ -39,4 +39,7 @@ This class diagram consists of one configuration class *Security*, further helpe
 
 ![Conceptual Class Diagram Utils](https://github.com/team-bayou/UNO-Shareboard/blob/dev/src/main/resources/uml/domain-models/utils.png)
 
-# Interaction Diagram
+# Interaction Diagrams
+![SSD getAdList](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/ssd_getAdList.png)
+
+![SSD giveReview](https://github.com/team-bayou/UNO-Shareboard/blob/dev/doc/ssd_giveReview.png)
